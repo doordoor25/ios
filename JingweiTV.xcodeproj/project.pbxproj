@@ -1,0 +1,318 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 56;
+	objects = {
+	/* Begin PBXBuildFile section */
+		A1B2C3D4E5F60718293A000012 /* AppState.swift in Sources */ = {isa = PBXBuildFile; fileRef = A1B2C3D4E5F60718293A000013 /* AppState.swift */; };
+		A1B2C3D4E5F60718293A000014 /* CatchupUtils.swift in Sources */ = {isa = PBXBuildFile; fileRef = A1B2C3D4E5F60718293A000015 /* CatchupUtils.swift */; };
+		A1B2C3D4E5F60718293A000016 /* CatchupView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A1B2C3D4E5F60718293A000017 /* CatchupView.swift */; };
+		A1B2C3D4E5F60718293A000018 /* ChannelListView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A1B2C3D4E5F60718293A000019 /* ChannelListView.swift */; };
+		A1B2C3D4E5F60718293A00001A /* ChannelParser.swift in Sources */ = {isa = PBXBuildFile; fileRef = A1B2C3D4E5F60718293A00001B /* ChannelParser.swift */; };
+		A1B2C3D4E5F60718293A00001C /* ConfigStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = A1B2C3D4E5F60718293A00001D /* ConfigStore.swift */; };
+		A1B2C3D4E5F60718293A00001E /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A1B2C3D4E5F60718293A00001F /* ContentView.swift */; };
+		A1B2C3D4E5F60718293A000020 /* EpgParser.swift in Sources */ = {isa = PBXBuildFile; fileRef = A1B2C3D4E5F60718293A000021 /* EpgParser.swift */; };
+		A1B2C3D4E5F60718293A000022 /* JingweiTVApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = A1B2C3D4E5F60718293A000023 /* JingweiTVApp.swift */; };
+		A1B2C3D4E5F60718293A000024 /* Models.swift in Sources */ = {isa = PBXBuildFile; fileRef = A1B2C3D4E5F60718293A000025 /* Models.swift */; };
+		A1B2C3D4E5F60718293A000026 /* PlayerEngine.swift in Sources */ = {isa = PBXBuildFile; fileRef = A1B2C3D4E5F60718293A000027 /* PlayerEngine.swift */; };
+		A1B2C3D4E5F60718293A000028 /* QuickMenuView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A1B2C3D4E5F60718293A000029 /* QuickMenuView.swift */; };
+		A1B2C3D4E5F60718293A00002A /* SettingsViews.swift in Sources */ = {isa = PBXBuildFile; fileRef = A1B2C3D4E5F60718293A00002B /* SettingsViews.swift */; };
+		A1B2C3D4E5F60718293A00002C /* Theme.swift in Sources */ = {isa = PBXBuildFile; fileRef = A1B2C3D4E5F60718293A00002D /* Theme.swift */; };
+		A1B2C3D4E5F60718293A00002E /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = A1B2C3D4E5F60718293A000007 /* Assets.xcassets */; };
+		A1B2C3D4E5F60718293A000040 /* MobileVLCKit in Frameworks */ = {isa = PBXBuildFile; productRef = A1B2C3D4E5F60718293A000041 /* MobileVLCKit */; };
+	/* End PBXBuildFile section */
+	/* Begin PBXFileReference section */
+		A1B2C3D4E5F60718293A000006 /* JingweiTV.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = JingweiTV.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		A1B2C3D4E5F60718293A000013 /* AppState.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppState.swift; sourceTree = "<group>"; };
+		A1B2C3D4E5F60718293A000015 /* CatchupUtils.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CatchupUtils.swift; sourceTree = "<group>"; };
+		A1B2C3D4E5F60718293A000017 /* CatchupView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CatchupView.swift; sourceTree = "<group>"; };
+		A1B2C3D4E5F60718293A000019 /* ChannelListView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ChannelListView.swift; sourceTree = "<group>"; };
+		A1B2C3D4E5F60718293A00001B /* ChannelParser.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ChannelParser.swift; sourceTree = "<group>"; };
+		A1B2C3D4E5F60718293A00001D /* ConfigStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ConfigStore.swift; sourceTree = "<group>"; };
+		A1B2C3D4E5F60718293A00001F /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
+		A1B2C3D4E5F60718293A000021 /* EpgParser.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = EpgParser.swift; sourceTree = "<group>"; };
+		A1B2C3D4E5F60718293A000023 /* JingweiTVApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = JingweiTVApp.swift; sourceTree = "<group>"; };
+		A1B2C3D4E5F60718293A000025 /* Models.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Models.swift; sourceTree = "<group>"; };
+		A1B2C3D4E5F60718293A000027 /* PlayerEngine.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PlayerEngine.swift; sourceTree = "<group>"; };
+		A1B2C3D4E5F60718293A000029 /* QuickMenuView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = QuickMenuView.swift; sourceTree = "<group>"; };
+		A1B2C3D4E5F60718293A00002B /* SettingsViews.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SettingsViews.swift; sourceTree = "<group>"; };
+		A1B2C3D4E5F60718293A00002D /* Theme.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Theme.swift; sourceTree = "<group>"; };
+		A1B2C3D4E5F60718293A000007 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		A1B2C3D4E5F60718293A000008 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+	/* End PBXFileReference section */
+	/* Begin PBXFrameworksBuildPhase section */
+		A1B2C3D4E5F60718293A000009 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				A1B2C3D4E5F60718293A000040 /* MobileVLCKit in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+	/* End PBXFrameworksBuildPhase section */
+	/* Begin PBXGroup section */
+		A1B2C3D4E5F60718293A000003 = {
+			isa = PBXGroup;
+			children = (
+				A1B2C3D4E5F60718293A000004 /* JingweiTV */,
+				A1B2C3D4E5F60718293A000005 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		A1B2C3D4E5F60718293A000005 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				A1B2C3D4E5F60718293A000006 /* JingweiTV.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		A1B2C3D4E5F60718293A000004 /* JingweiTV */ = {
+			isa = PBXGroup;
+			children = (
+				A1B2C3D4E5F60718293A000013 /* AppState.swift */,
+				A1B2C3D4E5F60718293A000015 /* CatchupUtils.swift */,
+				A1B2C3D4E5F60718293A000017 /* CatchupView.swift */,
+				A1B2C3D4E5F60718293A000019 /* ChannelListView.swift */,
+				A1B2C3D4E5F60718293A00001B /* ChannelParser.swift */,
+				A1B2C3D4E5F60718293A00001D /* ConfigStore.swift */,
+				A1B2C3D4E5F60718293A00001F /* ContentView.swift */,
+				A1B2C3D4E5F60718293A000021 /* EpgParser.swift */,
+				A1B2C3D4E5F60718293A000023 /* JingweiTVApp.swift */,
+				A1B2C3D4E5F60718293A000025 /* Models.swift */,
+				A1B2C3D4E5F60718293A000027 /* PlayerEngine.swift */,
+				A1B2C3D4E5F60718293A000029 /* QuickMenuView.swift */,
+				A1B2C3D4E5F60718293A00002B /* SettingsViews.swift */,
+				A1B2C3D4E5F60718293A00002D /* Theme.swift */,
+				A1B2C3D4E5F60718293A000007 /* Assets.xcassets */,
+				A1B2C3D4E5F60718293A000008 /* Info.plist */,
+			);
+			path = JingweiTV;
+			sourceTree = "<group>";
+		};
+	/* End PBXGroup section */
+	/* Begin PBXNativeTarget section */
+		A1B2C3D4E5F60718293A000002 /* JingweiTV */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = A1B2C3D4E5F60718293A00000D /* Build configuration list for PBXNativeTarget "JingweiTV" */;
+			buildPhases = (
+				A1B2C3D4E5F60718293A000009 /* Frameworks */,
+				A1B2C3D4E5F60718293A00000A /* Sources */,
+				A1B2C3D4E5F60718293A00000B /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			packageProductDependencies = (
+				A1B2C3D4E5F60718293A000041 /* MobileVLCKit */,
+			);
+			name = JingweiTV;
+			productName = JingweiTV;
+			productReference = A1B2C3D4E5F60718293A000006 /* JingweiTV.app */;
+			productType = "com.apple.product-type.application";
+		};
+	/* End PBXNativeTarget section */
+	/* Begin PBXProject section */
+		A1B2C3D4E5F60718293A000001 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1500;
+				LastUpgradeCheck = 1500;
+				TargetAttributes = {
+					A1B2C3D4E5F60718293A000002 = {
+						CreatedOnToolsVersion = 15.0;
+					};
+				};
+			};
+			buildConfigurationList = A1B2C3D4E5F60718293A00000C /* Build configuration list for PBXProject "JingweiTV" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+				"zh-Hans",
+			);
+			mainGroup = A1B2C3D4E5F60718293A000003;
+			packageReferences = (
+				A1B2C3D4E5F60718293A000042 /* XCRemoteSwiftPackageReference "MobileVLCKit-SPM-Lite" */,
+			);
+			productRefGroup = A1B2C3D4E5F60718293A000005 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				A1B2C3D4E5F60718293A000002 /* JingweiTV */,
+			);
+		};
+	/* End PBXProject section */
+	/* Begin PBXResourcesBuildPhase section */
+		A1B2C3D4E5F60718293A00000B /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				A1B2C3D4E5F60718293A00002E /* Assets.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+	/* End PBXResourcesBuildPhase section */
+	/* Begin PBXSourcesBuildPhase section */
+		A1B2C3D4E5F60718293A00000A /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				A1B2C3D4E5F60718293A000012 /* AppState.swift in Sources */,
+				A1B2C3D4E5F60718293A000014 /* CatchupUtils.swift in Sources */,
+				A1B2C3D4E5F60718293A000016 /* CatchupView.swift in Sources */,
+				A1B2C3D4E5F60718293A000018 /* ChannelListView.swift in Sources */,
+				A1B2C3D4E5F60718293A00001A /* ChannelParser.swift in Sources */,
+				A1B2C3D4E5F60718293A00001C /* ConfigStore.swift in Sources */,
+				A1B2C3D4E5F60718293A00001E /* ContentView.swift in Sources */,
+				A1B2C3D4E5F60718293A000020 /* EpgParser.swift in Sources */,
+				A1B2C3D4E5F60718293A000022 /* JingweiTVApp.swift in Sources */,
+				A1B2C3D4E5F60718293A000024 /* Models.swift in Sources */,
+				A1B2C3D4E5F60718293A000026 /* PlayerEngine.swift in Sources */,
+				A1B2C3D4E5F60718293A000028 /* QuickMenuView.swift in Sources */,
+				A1B2C3D4E5F60718293A00002A /* SettingsViews.swift in Sources */,
+				A1B2C3D4E5F60718293A00002C /* Theme.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+	/* End PBXSourcesBuildPhase section */
+	/* Begin XCBuildConfiguration section */
+		A1B2C3D4E5F60718293A00000E /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+		A1B2C3D4E5F60718293A00000F /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_NS_ASSERTIONS = NO;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				VALIDATE_PRODUCT = YES;
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Release;
+		};
+		A1B2C3D4E5F60718293A000010 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = "";
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = JingweiTV/Info.plist;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.door.simpletv.ios;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Debug;
+		};
+		A1B2C3D4E5F60718293A000011 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = "";
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = JingweiTV/Info.plist;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.door.simpletv.ios;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Release;
+		};
+	/* End XCBuildConfiguration section */
+	/* Begin XCRemoteSwiftPackageReference section */
+		A1B2C3D4E5F60718293A000042 /* XCRemoteSwiftPackageReference "MobileVLCKit-SPM-Lite" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/MobileVLCKit-SPM/MobileVLCKit-SPM-Lite";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 3.7.3;
+			};
+		};
+	/* End XCRemoteSwiftPackageReference section */
+	/* Begin XCSwiftPackageProductDependency section */
+		A1B2C3D4E5F60718293A000041 /* MobileVLCKit */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = A1B2C3D4E5F60718293A000042 /* XCRemoteSwiftPackageReference "MobileVLCKit-SPM-Lite" */;
+			productName = MobileVLCKit;
+		};
+	/* End XCSwiftPackageProductDependency section */
+	/* Begin XCConfigurationList section */
+		A1B2C3D4E5F60718293A00000C /* Build configuration list for PBXProject "JingweiTV" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				A1B2C3D4E5F60718293A00000E /* Debug */,
+				A1B2C3D4E5F60718293A00000F /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		A1B2C3D4E5F60718293A00000D /* Build configuration list for PBXNativeTarget "JingweiTV" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				A1B2C3D4E5F60718293A000010 /* Debug */,
+				A1B2C3D4E5F60718293A000011 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+	/* End XCConfigurationList section */
+	};
+	rootObject = A1B2C3D4E5F60718293A000001 /* Project object */;
+}
