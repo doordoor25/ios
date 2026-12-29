@@ -33,6 +33,12 @@ private struct PanelShell<Content: View>: View {
     let onBack: () -> Void
     let content: Content
 
+    init(title: String, onBack: @escaping () -> Void, @ViewBuilder content: () -> Content) {
+        self.title = title
+        self.onBack = onBack
+        self.content = content()
+    }
+
     var body: some View {
         GeometryReader { geo in
             VStack(spacing: 0) {

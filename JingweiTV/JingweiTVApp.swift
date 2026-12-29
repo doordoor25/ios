@@ -5,7 +5,7 @@ import AVFoundation
 struct JingweiTVApp: App {
     init() {
         let session = AVAudioSession.sharedInstance()
-        try? session.setCategory(.playback, mode: .default, options: [.allowBackgroundAudio])
+        try? session.setCategory(.playback, mode: .default)
         try? session.setActive(true)
     }
 

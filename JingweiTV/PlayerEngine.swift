@@ -1,6 +1,7 @@
 import Foundation
 import AVFoundation
 import CoreMedia
+import SwiftUI
 import UIKit
 import MobileVLCKit
 
@@ -62,7 +63,7 @@ final class PlayerEngine: NSObject, ObservableObject, VLCMediaPlayerDelegate {
         }
     }
 
-    private var vlcContentMode: UIView.ContentMode {
+    var vlcContentMode: UIView.ContentMode {
         switch ConfigStore.shared.aspectMode {
         case 3: return .scaleToFill
         case 5: return .scaleAspectFill
@@ -276,8 +277,9 @@ final class PlayerEngine: NSObject, ObservableObject, VLCMediaPlayerDelegate {
         guard let track = item.tracks.first(where: { $0.assetTrack?.mediaType == .video }),
               let assetTrack = track.assetTrack else { return }
         let size = assetTrack.naturalSize
-        let desc = assetTrack.formatDescriptions.first as? CMFormatDescription
-        let codecType = desc.map { CMFormatDescriptionGetMediaSubType($0) } ?? 0
+        let codecType: FourCharCode = assetTrack.formatDescriptions.first.map {
+            CMFormatDescriptionGetMediaSubType($0 as! CMFormatDescription)
+        } ?? 0
         let bytes = withUnsafeBytes(of: codecType.bigEndian) { Array($0) }
         let fourCC = String(bytes: bytes, encoding: .ascii) ?? "--"
         DispatchQueue.main.async {
