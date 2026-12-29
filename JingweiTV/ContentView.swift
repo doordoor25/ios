@@ -15,7 +15,7 @@ struct ContentView: View {
                     .onTapGesture { x in
                         if state.panel != .none {
                             state.closeAllPanels()
-                        } else if x < geo.size.width * 0.34 {
+                        } else if x.x < geo.size.width * 0.34 {
                             state.panel = .channels
                         } else {
                             state.flashInfo()
